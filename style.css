@@ -3,4 +3,5 @@ body{
 }
 ul{
     display: flex;
+    gap: 10px;
 }
